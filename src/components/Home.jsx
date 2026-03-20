@@ -118,48 +118,7 @@ export default function Home() {
             </p>
  
             {/* CTAs */}
-            <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <button style={{
-                display: "flex", alignItems: "center", gap: 8,
-                background: "linear-gradient(135deg, #f39c12, #e67e22)",
-                border: "none",
-                borderRadius: 4,
-                padding: "14px 28px",
-                fontSize: 14,
-                fontWeight: 700,
-                letterSpacing: "0.1em",
-                textTransform: "uppercase",
-                color: "#0a0a0a",
-                cursor: "pointer",
-                transition: "all 0.2s",
-              }}
-                onMouseEnter={e => { e.currentTarget.style.transform = "scale(1.04)"; e.currentTarget.style.boxShadow = "0 8px 24px rgba(243,156,18,0.35)"; }}
-                onMouseLeave={e => { e.currentTarget.style.transform = "scale(1)"; e.currentTarget.style.boxShadow = "none"; }}
-              >
-                <Play size={16} fill="#0a0a0a" />
-                Download Now
-              </button>
-              <button style={{
-                display: "flex", alignItems: "center", gap: 8,
-                background: "transparent",
-                border: "1px solid rgba(255,255,255,0.2)",
-                borderRadius: 4,
-                padding: "14px 28px",
-                fontSize: 14,
-                fontWeight: 700,
-                letterSpacing: "0.1em",
-                textTransform: "uppercase",
-                color: "rgba(255,255,255,0.7)",
-                cursor: "pointer",
-                transition: "all 0.2s",
-              }}
-                onMouseEnter={e => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.5)"; e.currentTarget.style.color = "#fff"; }}
-                onMouseLeave={e => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)"; e.currentTarget.style.color = "rgba(255,255,255,0.7)"; }}
-              >
-                Watch Trailer
-                <ChevronRight size={16} />
-              </button>
-            </div>
+           
           </div>
  
           {/* Stats */}
